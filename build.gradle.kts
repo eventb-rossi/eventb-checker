@@ -21,7 +21,7 @@ java {
 
 dependencies {
     implementation("de.hhu.stups:rodin-eventb-ast:3.8.0")
-    implementation("de.hhu.stups:eventbstruct:2.16.1")
+    implementation("de.hhu.stups:eventbstruct:2.16.2")
     implementation("com.github.ajalt.clikt:clikt:5.2.1")
     implementation("org.json:json:20260814")
 
